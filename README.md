@@ -124,6 +124,6 @@
 
 ### `05 / LET'S BUILD SOMETHING`
 
-> Open to conversations on **product, GTM engineering, and building companies from zero**. *(Not open to internships.)*
+> Open to conversations on **product, GTM engineering, and building companies from zero**.
 
-`SYS.01` · `IR-2026` · **[irfan.qzz.io](https://irfan.qzz.io/)** · `ALL GRID LINES INTENTIONAL`
+`SYS.01` · `IR-2026` · **[irfan.qzz.io](https://irfan.qzz.io/)** · `CURIOSITY DRIVES ME`
